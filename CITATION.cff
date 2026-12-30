@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-30
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/mik-tf/mixed-plaplacian-linear-reduction-sub-airy-dip"
+keywords:
+  - p-Laplacian eigenvalues
+  - eigenvalue ratio
+  - Sturm-Liouville theory
+  - mixed Dirichlet-Neumann boundary conditions
+  - convex potentials
+  - Airy functions

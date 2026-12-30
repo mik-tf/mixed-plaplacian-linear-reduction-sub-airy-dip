@@ -1,0 +1,103 @@
+=== GCC 13.3 VERIFY ===
+compiler=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+cflags=-std=c99 -Wall -Wextra -Werror -ffp-contract=off -mno-fma -fno-builtin
+libm_linked=0
+FMA=0
+-O0 == -O2 == UBSan (cert sha256=89daf87779cdd200eff78f5f52089941ed01c1ce311db809ac8591c59b826e03)
+-O0 == -O2 == UBSan (sabotage sha256=6beae735e391ac5df3fc1c6615173e85b848b5039b809cb18fc5f5bb54c8cc69)
+BARTA_MIN_W_OVER_X_LO=0x1.f99938d105e54p+18 (517732.887758)
+BARTA_MIN_RTILDE_LO=0x1.97d7dc4667854p+17 (208815.720899)
+BARTA_LAM1_LOWER_BOUND=0x1.24p+5 (36.500000)
+RITZ_A00_LO=0x1.76999df0db63dp+45 (5.148464e+13)
+RITZ_SYLVESTER_DET_LO=0x1.18664fa742fd8p+78 (3.310375e+23)
+RITZ_LAM2_UPPER_BOUND=0x1.eaccccccccccfp+5 (61.350000)
+AIRY_RHO_ENCLOSURE=[0x1.7540f27ca6032p-1, 0x1.7540f27d0f172p-1] ([0.729011132923, 0.729011132971])
+AIRY_A1_BRACKET=[0x1.2b4395810624cp+1, 0x1.2b645a1cac085p+1] ([2.338000, 2.339000])
+AIRY_A2_BRACKET=[0x1.05916872b020ap+2, 0x1.05a1cac083129p+2] ([4.087000, 4.088000])
+R2_64_UPPER=0x1.ae4a585f62e4ep+0 (1.680821917808)
+AIRY_LIMIT_LOWER=0x1.bf50e1e6d3abdp+0 (1.747327917914)
+SUB_AIRY_DIP_CERTIFIED=PASS
+SELFTEST control_intact: PASS (rc=0)
+SELFTEST sabotage_barta_mu1_high: REJECTED (rc=1 != 0)
+SELFTEST sabotage_ritz_mu2_low: REJECTED (rc=2 != 0)
+SELFTEST sabotage_airy_recurrence: REJECTED (rc=3 != 0)
+SELFTEST sabotage_barta_sign: REJECTED (rc=1 != 0)
+SELFTEST_ALL_PASS (1 control passed, 4/4 sabotage mutants rejected)
+=== LEAN BUILD ===
+⚠ [18250/18254] Replayed MixedPlapAiry.Basic
+warning: MixedPlapAiry/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: MixedPlapAiry/Basic.lean:6:5: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: MixedPlapAiry/Basic.lean:47:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [18251/18254] Ran MixedPlapAiry.Basic:irArts
+warning: MixedPlapAiry/Basic.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (18254 jobs).
+=== AXIOMS ===
+'MixedPlapAiry.secant_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPlapAiry.strict_secant_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPlapAiry.right_lobe_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPlapAiry.nonlinear_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPlapAiry.escape_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedPlapAiry.airy_dip' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== LEANCHECKER ===
+LEANCHECKER_EXIT=0
+=== LEAN CHALLENGE CHECK ===
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "4502c69f76bc93c0a1be9fce90e84490d8bd7e05e70b4a613e5ea273aa78c16d",
+  "lines": 48,
+  "theorems": [
+    "MixedPlapAiry.secant_sign",
+    "MixedPlapAiry.strict_secant_integral",
+    "MixedPlapAiry.right_lobe_forced",
+    "MixedPlapAiry.nonlinear_excluded",
+    "MixedPlapAiry.escape_bound",
+    "MixedPlapAiry.airy_dip"
+  ],
+  "modules": [
+    "MixedPlapAiry.Basic"
+  ],
+  "axioms": {
+    "MixedPlapAiry.secant_sign": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedPlapAiry.strict_secant_integral": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedPlapAiry.right_lobe_forced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedPlapAiry.nonlinear_excluded": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedPlapAiry.escape_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MixedPlapAiry.airy_dip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

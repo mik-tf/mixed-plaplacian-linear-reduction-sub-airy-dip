@@ -1,0 +1,8 @@
+-O0 == -O2 (cert sha256=89daf87779cdd200eff78f5f52089941ed01c1ce311db809ac8591c59b826e03, sabotage sha256=6beae735e391ac5df3fc1c6615173e85b848b5039b809cb18fc5f5bb54c8cc69)
+FMA=0
+libm_linked=0
+SELFTEST control_intact: PASS (rc=0)
+SELFTEST sabotage_barta_mu1_high: REJECTED (rc=1 != 0)
+SELFTEST sabotage_ritz_mu2_low: REJECTED (rc=2 != 0)
+SELFTEST sabotage_airy_recurrence: REJECTED (rc=3 != 0)
+SELFTEST sabotage_barta_sign: REJECTED (rc=1 != 0)

@@ -1,0 +1,31 @@
+{
+  "title": "All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/mixed-plaplacian-linear-reduction-sub-airy-dip",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>For every 1 &lt; p &lt; infinity, we study the ratio R_p(V) = lambda_{2,p}(V)/lambda_{1,p}(V) of the first two eigenvalues of the one-dimensional p-Laplacian on [0, 1] with mixed Dirichlet-Neumann boundary conditions u(0) = 0, u'(1) = 0 and a continuous nonnegative increasing convex potential V with V(0) = 0. Using unit p-sine Prufer differentiability, lobe Riccati monotonicity of v/u, a convex homotopy with a uniform escape bound, a forced right positive lobe, and a secant sign contradiction, we prove that R_p(V) &gt;= C_p := inf_{c &gt;= 0} R_p(c x), with strict inequality for every nonlinear convex potential V and without any uniqueness assumption on the scalar minimization. For p = 2, an exact Airy determinant and asymptotic expansion show that C_2 is attained at a finite positive slope c_* &gt; 0 (numerically a stationary candidate occurs at c_stat = 63.87462485..., R_2(c_stat x) = 1.654198555352...) strictly below the half-line Dirichlet Airy ratio a_2/a_1 = 1.748401046865..., with equality if and only if V(x) = c x for a minimizing slope c. The algebraic and sign core is formalized in Lean 4 on Mathlib v4.36.0 with zero sorry in MixedPlapAiry.Basic and standard axioms only, paired with a zero-libm IEEE-754 C99 interval certifier for the sub-Airy dip and high-precision mpmath and p-Laplacian shooting checks.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "p-Laplacian eigenvalues",
+    "eigenvalue ratio",
+    "Sturm-Liouville theory",
+    "mixed Dirichlet-Neumann boundary conditions",
+    "convex potentials",
+    "Airy functions"
+  ],
+  "language": "eng"
+}

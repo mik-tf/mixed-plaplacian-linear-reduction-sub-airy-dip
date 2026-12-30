@@ -1,0 +1,26 @@
+Adversarial Boundary-Hypothesis Scan (MT-425)
+Paper: All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials
+Date: 2026-12-30
+Status: PASS
+
+1. Domain and exponent hypotheses (1 < p < infinity, [0, 1], u(0) = 0, u'(1) = 0):
+   - Exponent boundary p = 1 and p = infinity: excluded explicitly in Theorem 1 (1 < p < infinity). At p = 2, the operator reduces to the classical Sturm-Liouville operator -u'' + V u.
+   - Mixed boundary conditions u(0) = 0 and u'(1) = 0: distinct from Dirichlet-Dirichlet (u(0) = u(1) = 0) and Neumann-Neumann (u'(0) = u'(1) = 0); reflection parity symmetry is broken, creating the finite-slope sub-Airy dip at p = 2.
+
+2. Potential hypotheses (V in C([0, 1]), V >= 0, increasing, convex, V(0) = 0):
+   - Boundary c = 0 (V = 0): linear potential with slope 0 gives R_p(0) = 3^p (9.0 for p = 2, 5.19615 for p = 1.5, 27.0 for p = 3.0), strictly above C_p (tested numerically and proved via Airy dip at p = 2).
+   - Boundary V(0) = 0: shifts V -> V + const raise lambda_1 and lambda_2 equally, decreasing R_p toward 1; thus V(0) = 0 (or nonnegativity without free constant shift) is essential and stated explicitly.
+   - Convexity hypothesis: if V is strictly concave (e.g. V(x) = c(1 - (1-x)^2)), the secant through crossings (a, b) lies below V on [a, b] and above V outside, reversing the sign of (V - sx - d) D.
+   - Increasing hypothesis: V(0) = 0, V >= 0, and convexity together automatically imply V is nondecreasing on [0, 1] (since for 0 < x < y <= 1, V(x)/x <= V(y)/y and V >= 0 gives V(x) <= (x/y) V(y) <= V(y)).
+   - Piecewise-linear convex hinges (e.g. V(x) = 200 max(0, x - 0.4)) and wall-concentrated knots: since b < 1, the zero set of D in (0, 1] is finite (at most {a, b}); by continuity and nonlinearity of V on [0, 1], V - (s x + d) is nonzero on an open subinterval avoiding {a, b}, where (V - sx - d) D > 0 strictly.
+
+3. Homotopy and escape bound (Theorem 1, Lemma escape_bound):
+   - Escape to c -> infinity along c x + t V: blocked uniformly by 0 <= V <= V(1) x and min-max sandwiching lambda_{1,p}(cx + tV) <= lambda_{1,p}((c + V(1)) x) <= (1 + V(1)/c) lambda_{1,p}(cx) and lambda_{2,p}(cx + tV) >= lambda_{2,p}(cx), formalized in Lean 4 theorem escape_bound.
+   - Case t = 0: only possible if inf_{c,t} R_p(cx + tV) = C_p, in which case R_p(V) = C_p and (c_0, t_0) = (0, 1) already minimizes with t_0 > 0, yielding int x D >= 0 and int V D <= 0.
+   - Forced right positive lobe (b < 1): guaranteed by int x D >= 0 and int D = 1 - R_p < 0 (since lambda_{2,p} > lambda_{1,p} > 0), formalized in Lean 4 theorem right_lobe_forced.
+
+4. Finite-slope sub-Airy dip at p = 2 (Theorem 2, Lemma airy_dip):
+   - Boundary c -> infinity (T = c^(1/3) -> infinity): E_j(T) -> a_j from below with E_j(T) - a_j ~ Ai'(T - a_j) / (Bi'(T - a_j) pi Ai'(-a_j)^2) < 0 proved analytically; j = 2 shift exponentially dominates j = 1 shift, and the algebraic ratio step (b - f)/(a - e) < b/a is formalized in Lean 4 theorem airy_dip.
+   - Zero-libm C99 interval certificate (code/airy_dip_cert.c): certifies R_2(64 x) < 1.680822 < 1.747327 < a_2/a_1 with 0 FMA, 0 libm, -O0 == -O2 == UBSan byte-identity across GCC 15.2.0 and GCC 13.3.0, and 4/4 sabotage rejections.
+   - Lean 4 scope: lean/Challenge.lean contains 6 statement-only templates with sorry placeholders for audit matching; lean/MixedPlapAiry/Basic.lean proves all 6 algebraic/sign theorems with 0 sorry and standard axioms only.
+   - Uniqueness of c_*: Theorem 1 and Theorem 2 require NO uniqueness claim on the scalar minimization inf_{c >= 0} R_p(c x); equality holds iff V(x) = cx for a minimizing slope c.
