@@ -2,7 +2,7 @@
 title: "Why a Straight Ramp Beats Every Curve: Eigenvalue Ratios on a Mixed Rod"
 description: "A plain-language introduction to the paper: when a vibrating string or rod is clamped at one end and free at the other under a convex stiffening potential, the smallest ratio of its second to first tone occurs for a straight linear ramp, and at a finite slope strictly below the infinite-ramp limit."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -27,7 +27,7 @@ header_title: "Why a straight ramp beats every curve"
 
 **Keywords.** eigenvalue ratio; vibrating string; mixed boundary conditions; convex potentials; Airy functions.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25823440](https://doi.org/10.5281/zenodo.25823440). Preprint. CC BY 4.0.*
 
 # One end clamped, one end free {#sec.mixed}
 

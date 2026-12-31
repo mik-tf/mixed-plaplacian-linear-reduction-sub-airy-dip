@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25823440](https://doi.org/10.5281/zenodo.25823440))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25823440.svg)](https://doi.org/10.5281/zenodo.25823440)
 
 For every exponent $1 < p < \infty$, the ratio $R_p(V) = \lambda_{2,p}(V)/\lambda_{1,p}(V)$ of the first two eigenvalues of the one-dimensional $p$-Laplacian on $[0, 1]$ with mixed Dirichlet-Neumann boundary conditions $u(0) = 0, u'(1) = 0$ and any continuous nonnegative increasing convex potential $V$ with $V(0) = 0$ is bounded below by $C_p := \inf_{c \ge 0} R_p(cx)$, with strict inequality for every nonlinear $V$. At $p = 2$, $C_2$ is attained at a finite positive slope strictly below the Dirichlet half-line Airy limit $a_2/a_1$.
 
@@ -39,7 +41,7 @@ The Lean 4 project builds with zero `sorry` and standard axioms only, verifying 
 
 ## Cite as
 
-Michaël Perreault, *All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

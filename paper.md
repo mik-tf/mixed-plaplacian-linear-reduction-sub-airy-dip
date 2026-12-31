@@ -2,7 +2,7 @@
 title: "All-p Linear-Potential Reduction and Strict Finite-Slope Sub-Airy Dip for Mixed Dirichlet-Neumann Convex Potentials"
 description: "For every p strictly between 1 and infinity, the mixed Dirichlet-Neumann p-Laplacian ratio R_p(V) on the unit interval for any nonnegative increasing convex V with V(0) = 0 is bounded below by inf R_p(cx) over c at least 0, strictly for nonlinear V. For p = 2, attainment occurs at a finite positive slope strictly below the half-line Airy limit a_2/a_1."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 34L15 (primary); 34B24, 35P15, 35J92 (secondary).
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25823440](https://doi.org/10.5281/zenodo.25823440). Preprint. CC BY 4.0.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -361,7 +361,7 @@ Reducing the mixed Dirichlet-Neumann $p$-Laplacian eigenvalue ratio over increas
 
 # Code and data {#sec.code}
 
-This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, pure-Python verification script, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/mixed-plaplacian-linear-reduction-sub-airy-dip; the archived DOI is added in version 1.0.1.
+This archive contains the Lean 4 project in `lean/`, the zero-libm C99 interval certifier, pure-Python verification script, and figure generator in `code/`, archived verification logs in `results/`, the figures in `figures/`, and an introduction for non-specialists in `intro/`. The code and data are archived at https://github.com/mik-tf/mixed-plaplacian-linear-reduction-sub-airy-dip (DOI: 10.5281/zenodo.25823440).
 
 # Acknowledgements {#sec.ack .unnumbered}
 
